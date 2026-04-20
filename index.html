@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothing Donation Website</title>
+    <link rel="stylesheet" href="style.css"> <!-- Link to CSS file -->
+</head>
+<body>
+    <header id="header">
+        <h1>Donate Me!</h1>
+        <nav>
+            <ul>
+                <li><a href="#donation-locations">Donation Locations</a></li>
+                <li><a href="#quiz">Clothing Condition Quiz</a></li>
+                <li><a href="#contact-form">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+   
+    <section id="donation-locations">
+        <h2>Clothing Donation Locations Near You</h2>
+        <label for="location">Enter your location:</label>
+        <input type="text" id="location" placeholder="Enter your city or zip code">
+        <button onclick="findLocations()">Find Locations</button>
+        <div id="locations-list"></div>
+    </section>
+
+   
+    <section id="quiz">
+        <h2>Is Your Clothing Ready for Donation?</h2>
+        <form id="clothing-quiz">
+            <label>Is the clothing free of stains?</label><br>
+            <input type="radio" name="stains" value="yes"> Yes
+            <input type="radio" name="stains" value="no"> No<br>
+
+            <label>Are there any visible rips or tears?</label><br>
+            <input type="radio" name="tears" value="yes"> Yes
+            <input type="radio" name="tears" value="no"> No<br>
+
+            <label>Is the clothing clean and odor-free?</label><br>
+            <input type="radio" name="clean" value="yes"> Yes
+            <input type="radio" name="clean" value="no"> No<br>
+
+            <label>Is the item still in style or usable by others?</label><br>
+            <input type="radio" name="style" value="yes"> Yes
+            <input type="radio" name="style" value="no"> No<br>
+
+            <label>Is it missing any buttons or zippers?</label><br>
+            <input type="radio" name="buttons" value="yes"> Yes
+            <input type="radio" name="buttons" value="no"> No<br>
+
+            <button type="button" onclick="submitQuiz()">Submit</button>
+        </form>
+        <div id="quiz-results"></div>
+    </section>
+
+    
+    <section id="contact-form">
+        <h2>Contact Us</h2>
+        <form action="https://api.web3forms.com/submit" method="POST">
+             <input type="hidden" name="access_key" value="14f570c4-d367-42f2-818b-c0a084890d2e">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea><br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <footer>
+        <p> 2026 Clothing Donation Website</p>
+    </footer>
+
+    <script src="clothing.js"></script> <!-- Link to JS file -->
+</body>
+</html>
