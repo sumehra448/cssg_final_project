@@ -43,7 +43,7 @@ function findLocations() {
         
     ];
 
-    // Display the locations (In a real scenario, fetch from an API or database)
+    
     if (location.toLowerCase().includes("Chapel Hill".toLowerCase()) || location.toLowerCase().includes("Durham".toLowerCase())) {
         locationsList.innerHTML = `<ul>${mockLocations.map(loc => `<li>${loc}</li>`).join('')}</ul>`;
     } else {
